@@ -54,12 +54,6 @@ Consistency > Speed.
 
 ---
 
-## 🐍 Snake Game Contribution Graph
-
-![snake animation](https://github.com/Kayllaoliveira/Kayllaoliveira/blob/output/github-contribution-grid-snake2.svg)
-
----
-
 ## 📫 Let’s Connect
 
 📧 Email: kayllaoliveir9901@gmail.com
